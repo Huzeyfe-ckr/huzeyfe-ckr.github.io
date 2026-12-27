@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Mes projets</title>
+    <meta name="description" content="Tous les projets de Huzeyfe-ckr : sites en ligne et dépôts GitHub." />
+    <meta name="theme-color" content="#f6f5f2" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#121211" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" href="icone.svg" type="image/svg+xml" />
+    <link rel="icon" href="icone.png" type="image/png" sizes="180x180" />
+    <link rel="apple-touch-icon" href="icone.png" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main class="page">
+      <header class="entete">
+        <div>
+          <h1>Mes projets</h1>
+          <p class="doux" id="resume" role="status">Chargement…</p>
+        </div>
+        <input
+          type="search"
+          id="recherche"
+          placeholder="Rechercher un projet"
+          aria-label="Rechercher un projet"
+          autocomplete="off"
+          spellcheck="false"
+        />
+      </header>
+
+      <section id="section-sites" aria-labelledby="titre-sites" hidden>
+        <h2 id="titre-sites">Sites en ligne</h2>
+        <ul class="grille" id="sites"></ul>
+      </section>
+
+      <section id="section-depots" aria-labelledby="titre-depots" hidden>
+        <h2 id="titre-depots">Autres dépôts</h2>
+        <ul class="grille" id="depots"></ul>
+      </section>
+
+      <p class="doux" id="vide" hidden>Aucun projet ne correspond à cette recherche.</p>
+      <noscript><p>Active JavaScript, ou va sur <a href="https://github.com/Huzeyfe-ckr?tab=repositories">mes dépôts GitHub</a>.</p></noscript>
+    </main>
+  </body>
+</html>

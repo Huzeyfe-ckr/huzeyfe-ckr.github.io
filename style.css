@@ -1,0 +1,218 @@
+:root {
+  color-scheme: light dark;
+  --fond: #f6f5f2;
+  --surface: #ffffff;
+  --surface-survol: #f1efea;
+  --texte: #1c1b19;
+  --texte-doux: #6b6862;
+  --bordure: rgb(0 0 0 / 0.09);
+  --bordure-forte: rgb(0 0 0 / 0.16);
+  --focus: #2563eb;
+  --ombre-forte: rgb(30 25 15 / 0.12);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --fond: #121211;
+    --surface: #1c1c1a;
+    --surface-survol: #262624;
+    --texte: #ecebe8;
+    --texte-doux: #9b9891;
+    --bordure: rgb(255 255 255 / 0.08);
+    --bordure-forte: rgb(255 255 255 / 0.16);
+    --focus: #60a5fa;
+    --ombre-forte: rgb(0 0 0 / 0.5);
+  }
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+body {
+  min-height: 100vh;
+  background: var(--fond);
+  color: var(--texte);
+  font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  width: 100%;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 56px 24px;
+}
+
+.entete {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+h1 {
+  font-size: 30px;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.025em;
+}
+
+h2 {
+  margin-bottom: 16px;
+  color: var(--texte-doux);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.doux {
+  color: var(--texte-doux);
+  font-size: 14px;
+}
+
+.entete .doux {
+  margin-top: 4px;
+}
+
+#recherche {
+  width: 280px;
+  max-width: 100%;
+  padding: 10px 14px;
+  border: 1px solid var(--bordure-forte);
+  border-radius: 8px;
+  background: var(--surface);
+  color: inherit;
+  font: inherit;
+}
+
+#recherche::placeholder {
+  color: var(--texte-doux);
+  opacity: 1;
+}
+
+.grille {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+}
+
+/* Toute la carte est cliquable : le lien du nom s'étend dessus. */
+.carte {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 16px;
+  border: 1px solid var(--bordure);
+  border-radius: 12px;
+  background: var(--surface);
+  transition: box-shadow 150ms;
+}
+
+.carte:hover {
+  box-shadow: 0 6px 20px var(--ombre-forte);
+}
+
+.carte-texte {
+  flex: 1;
+  min-width: 0;
+}
+
+.carte-nom {
+  font-weight: 500;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.carte-nom::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 12px;
+}
+
+.carte-nom:focus-visible {
+  outline: none;
+}
+
+.carte-nom:focus-visible::after {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.carte-description {
+  display: -webkit-box;
+  overflow: hidden;
+  margin-top: 2px;
+  color: var(--texte-doux);
+  font-size: 14px;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+.carte-infos {
+  margin-top: 6px;
+  color: var(--texte-doux);
+  font-size: 12px;
+}
+
+.carte-github {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  padding: 8px;
+  border-radius: 8px;
+  color: var(--texte-doux);
+}
+
+.carte-github:hover {
+  background: var(--surface-survol);
+  color: var(--texte);
+}
+
+.carte-github svg {
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+@media (max-width: 640px) {
+  .page {
+    gap: 32px;
+    padding: 32px 16px;
+  }
+
+  #recherche {
+    width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .carte {
+    transition: none;
+  }
+}

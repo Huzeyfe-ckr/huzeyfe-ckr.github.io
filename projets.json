@@ -1,0 +1,194 @@
+[
+  {
+    "name": "Wallet",
+    "description": "Wallet : gestion de budget, en livres, dollars ou en euros. Budgets, graphiques, hors ligne.",
+    "html_url": "https://github.com/Huzeyfe-ckr/Wallet",
+    "has_pages": true,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-27T20:07:52Z"
+  },
+  {
+    "name": "FreeTube",
+    "description": null,
+    "html_url": "https://github.com/Huzeyfe-ckr/FreeTube",
+    "has_pages": false,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-24T13:21:16Z"
+  },
+  {
+    "name": "MusicApp",
+    "description": null,
+    "html_url": "https://github.com/Huzeyfe-ckr/MusicApp",
+    "has_pages": true,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-23T20:19:07Z"
+  },
+  {
+    "name": "Post-It",
+    "description": "Un tableau en liège sur lequel on colle des post-it pour prendre des notes et s'organiser.",
+    "html_url": "https://github.com/Huzeyfe-ckr/Post-It",
+    "has_pages": false,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-19T22:56:07Z"
+  },
+  {
+    "name": "Zombie_Shooter_Unity",
+    "description": "Jeu unity",
+    "html_url": "https://github.com/Huzeyfe-ckr/Zombie_Shooter_Unity",
+    "has_pages": false,
+    "language": "C#",
+    "pushed_at": "2026-12-18T11:03:34Z"
+  },
+  {
+    "name": "Secret-Santa",
+    "description": "Le Secret Santa (ou Père Noël secret) est un échange de cadeaux tirés au sort anonymement entre les membres d'un groupe",
+    "html_url": "https://github.com/Huzeyfe-ckr/Secret-Santa",
+    "has_pages": true,
+    "language": "JavaScript",
+    "pushed_at": "2026-12-15T14:42:15Z"
+  },
+  {
+    "name": "Projet-Librarie",
+    "description": "Projet en Symfony Docker",
+    "html_url": "https://github.com/Huzeyfe-ckr/Projet-Librarie",
+    "has_pages": false,
+    "language": "PHP",
+    "pushed_at": "2026-12-13T17:41:06Z"
+  },
+  {
+    "name": "ChessGameAnalizer",
+    "description": "Free Chess game analizer with stockfish ",
+    "html_url": "https://github.com/Huzeyfe-ckr/ChessGameAnalizer",
+    "has_pages": true,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-01T17:34:46Z"
+  },
+  {
+    "name": "Vitesse_de_frappe",
+    "description": "Jeu pour travailler sa vitesse de frappe sur le clavier",
+    "html_url": "https://github.com/Huzeyfe-ckr/Vitesse_de_frappe",
+    "has_pages": true,
+    "language": "CSS",
+    "pushed_at": "2026-11-07T15:06:23Z"
+  },
+  {
+    "name": "LearnNextJs",
+    "description": null,
+    "html_url": "https://github.com/Huzeyfe-ckr/LearnNextJs",
+    "has_pages": false,
+    "language": "TypeScript",
+    "pushed_at": "2026-10-28T23:00:07Z"
+  },
+  {
+    "name": "chatApp2026",
+    "description": null,
+    "html_url": "https://github.com/Huzeyfe-ckr/chatApp2026",
+    "has_pages": false,
+    "language": "JavaScript",
+    "pushed_at": "2026-10-22T07:45:00Z"
+  },
+  {
+    "name": "Stylex",
+    "description": "un mini projet pour apprendre stylex",
+    "html_url": "https://github.com/Huzeyfe-ckr/Stylex",
+    "has_pages": false,
+    "language": "TypeScript",
+    "pushed_at": "2026-10-12T15:06:08Z"
+  },
+  {
+    "name": "chat-app",
+    "description": null,
+    "html_url": "https://github.com/Huzeyfe-ckr/chat-app",
+    "has_pages": false,
+    "language": "JavaScript",
+    "pushed_at": "2026-10-01T09:09:54Z"
+  },
+  {
+    "name": "Exercice_10nouveautes_css",
+    "description": "Exercice en BUT3 pour avoir les nouvelles propriétés du CSS en 2026",
+    "html_url": "https://github.com/Huzeyfe-ckr/Exercice_10nouveautes_css",
+    "has_pages": true,
+    "language": "JavaScript",
+    "pushed_at": "2026-09-18T08:11:12Z"
+  },
+  {
+    "name": "Nouveautes_css",
+    "description": "10 nouveautés css",
+    "html_url": "https://github.com/Huzeyfe-ckr/Nouveautes_css",
+    "has_pages": false,
+    "language": null,
+    "pushed_at": "2026-09-18T08:10:59Z"
+  },
+  {
+    "name": "SAE-402",
+    "description": "Partie individuel",
+    "html_url": "https://github.com/Huzeyfe-ckr/SAE-402",
+    "has_pages": true,
+    "language": "JavaScript",
+    "pushed_at": "2026-02-27T10:11:22Z"
+  },
+  {
+    "name": "SAE402-Website",
+    "description": null,
+    "html_url": "https://github.com/Huzeyfe-ckr/SAE402-Website",
+    "has_pages": true,
+    "language": "CSS",
+    "pushed_at": "2026-02-27T10:04:42Z"
+  },
+  {
+    "name": "arborescense_de_competences",
+    "description": null,
+    "html_url": "https://github.com/Huzeyfe-ckr/arborescense_de_competences",
+    "has_pages": true,
+    "language": "HTML",
+    "pushed_at": "2026-01-20T19:30:59Z"
+  },
+  {
+    "name": "SAE301",
+    "description": "Base code for SAE301",
+    "html_url": "https://github.com/Huzeyfe-ckr/SAE301",
+    "has_pages": true,
+    "language": "PHP",
+    "pushed_at": "2026-01-20T18:54:32Z"
+  },
+  {
+    "name": "nuitducodemmi26",
+    "description": null,
+    "html_url": "https://github.com/Huzeyfe-ckr/nuitducodemmi26",
+    "has_pages": true,
+    "language": "JavaScript",
+    "pushed_at": "2026-01-09T06:17:38Z"
+  },
+  {
+    "name": "start-tailwind",
+    "description": null,
+    "html_url": "https://github.com/Huzeyfe-ckr/start-tailwind",
+    "has_pages": false,
+    "language": "CSS",
+    "pushed_at": "2025-10-07T13:57:19Z"
+  },
+  {
+    "name": "TD5-TailwindCss",
+    "description": "exercice tailwindcss",
+    "html_url": "https://github.com/Huzeyfe-ckr/TD5-TailwindCss",
+    "has_pages": true,
+    "language": "HTML",
+    "pushed_at": "2025-09-23T17:00:51Z"
+  },
+  {
+    "name": "sae105",
+    "description": "sea105",
+    "html_url": "https://github.com/Huzeyfe-ckr/sae105",
+    "has_pages": false,
+    "language": null,
+    "pushed_at": "2025-05-01T19:51:24Z"
+  },
+  {
+    "name": "SAE2.03-Huzeyfe_ckr-WebSiteMolotovTV",
+    "description": "Starter project for SAE 2.03",
+    "html_url": "https://github.com/Huzeyfe-ckr/SAE2.03-Huzeyfe_ckr-WebSiteMolotovTV",
+    "has_pages": false,
+    "language": "HTML",
+    "pushed_at": "2025-04-18T14:43:52Z"
+  }
+]
